@@ -23,15 +23,15 @@ class Tobby < Formula
   desc "Carries OCI assets across network zones, down to air-gapped ones"
   homepage "https://tobbyfetch.dev/"
   license "GPL-3.0-only"
-  version "0.7.0" # bumped by the release workflow
+  version "0.7.1" # bumped by the release workflow
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/tobby-fetch/tobby-fetch/releases/download/v#{version}/tobby-darwin-arm64"
-      sha256 "b31fbe904a9687071181633c4f203236af9f23cfb5128e9846d07dbd9a0d689a" # bumped by the release workflow
+      sha256 "4609b16c6b3531464fbf080e659907518ba5248ead2239e4a93b84136c313496" # bumped by the release workflow
     else
       url "https://github.com/tobby-fetch/tobby-fetch/releases/download/v#{version}/tobby-darwin-amd64"
-      sha256 "098beed615decb659d245cb3351c0f1db3fe150a2a0a86350dbf5989aadc9024" # bumped by the release workflow
+      sha256 "84702a77b9b6caf558fa90d5963cbc998526bf2deb405ccd7b515372f252cc75" # bumped by the release workflow
     end
   end
 
